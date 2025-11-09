@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Все категории</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .category-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .category-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .category-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        .category-name {
+            font-size: 1.4rem;
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .category-label {
+            font-size: 0.85rem;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Все категории</h1>
+
+        <div class="cards-grid">
+            <!-- Django template loop would go here -->
+            <!-- {% for i in categories %} -->
+
+            <!-- Example cards to show design -->
+            <div class="category-card">
+                <div class="category-icon">📚</div>
+                <p class="category-label">Название:</p>
+                <p class="category-name">Электроника</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">🎨</div>
+                <p class="category-label">Название:</p>
+                <p class="category-name">Искусство</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">⚽</div>
+                <p class="category-label">Название:</p>
+                <p class="category-name">Спорт</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">🍔</div>
+                <p class="category-label">Название:</p>
+                <p class="category-name">Еда</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">🎵</div>
+                <p class="category-label">Название:</p>
+                <p class="category-name">Музыка</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">✈️</div>
+                <p class="category-label">Название:</p>
+                <p class="category-name">Путешествия</p>
+            </div>
+
+            <!-- {% endfor %} -->
+        </div>
+    </div>
+</body>
+</html>
